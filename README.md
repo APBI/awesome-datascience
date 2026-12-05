@@ -1,4 +1,4 @@
-﻿<div align="center"><img src="./assets/head.jpg"></div>
+<div align="center"><img src="./assets/head.jpg"></div>
 
 # AWESOME DATA SCIENCE
 
@@ -599,6 +599,7 @@ These are some Machine Learning and Data Mining algorithms and models help you t
 | [Apache Flink](https://flink.apache.org/) | A platform for efficient, distributed, general-purpose data processing. |
 | [Apache Hama](https://hama.apache.org/) | Apache Hama is an Apache Top-Level open source project, allowing you to do advanced analytics beyond MapReduce. |
 | [Weka](https://ml.cms.waikato.ac.nz/weka/index.html) | Weka is a collection of machine learning algorithms for data mining tasks. |
+| [dashAI](https://github.com/DashAISoftware/dashAI) | Open source graphical app that runs locally to train, evaluate, compare and explain machine learning models on tabular, text, image and time series data without writing code. |
 | [Octave](https://www.gnu.org/software/octave/) | GNU Octave is a high-level interpreted language, primarily intended for numerical computations.(Free Matlab) |
 | [Apache Spark](https://spark.apache.org/) | Lightning-fast cluster computing |
 | [Hydrosphere Mist](https://github.com/Hydrospheredata/mist) | a service for exposing Apache Spark analytics jobs and machine learning models as realtime, batch or reactive web services. |
@@ -1156,6 +1157,7 @@ Some data mining competition platforms
 - [A community-curated database of well-known people, places, and things](https://developers.google.com/freebase/)
 - [Google Public Data](https://datacommons.org/)
 - [World Bank Data](https://data.worldbank.org/)
+- [Folkroom Living Cultural Traditions Dataset](https://github.com/akshaykrsingh25/folkroom-open-data) - Source-cited global dataset of living folk traditions with verified Wikidata identifiers, coordinates, UNESCO inscriptions, and vitality tiers in CSV, JSONL, and Croissant 1.0.
 - [NYC Taxi data](https://chriswhong.github.io/nyctaxi/)
 - [Open Data Philly](https://opendataphilly.org/) Connecting people with data for Philadelphia
 - [grouplens.org](https://grouplens.org/datasets/) Sample movie (with ratings), book and wiki datasets
